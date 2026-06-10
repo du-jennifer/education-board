@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  background-color: rgb(78, 138, 217);
+}
+
+.banner {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.content {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 4rem 4rem;
+  box-sizing: border-box;
+}
+
+.Resources-Grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  width: 100%;
+}
+
+@media (max-width: 1100px) {
+  .Resources-Grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .Resources-Grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .Resources-Grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ResourceCard {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  border: 1px solid black;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: rgb(192, 180, 224);
+}
+
+.content h1 {
+  font-weight: bold;
+  font-size: 35px;
+}
+
+.content h2 {
+  margin-bottom: 40px;
+  font-size: 20px;
+}
+
+.card-image {
+  flex: 0 0 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  overflow: hidden;
+  padding: 1rem;
+}
+
+.ResourceCard img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+
+.ResourceCard h3 {
+  margin: 0;
+  font-weight: bold;
+}
+
+.ResourceCard h4 {
+  margin: 0;
+  font-weight: normal;
+}
+
+.resource-button {
+  display: inline-block;
+  padding: 7px 15px;
+  background-color: #184b7a;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 10px;
+  margin-bottom: 50px;
+}
+
+.resource-button:hover {
+  background-color: #123a5d;
+}
