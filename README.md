@@ -34,7 +34,7 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented required features:
 
-![Video Walkthrough](https://i.imgur.com/3kGBzwE.gif)
+![Video Walkthrough](src/assets/walkthrough_ed_board.gif)
 
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with ...  
